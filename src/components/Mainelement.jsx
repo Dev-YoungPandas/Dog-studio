@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import DogImagePreloader from './Preloader/Preloader';
 import { Canvas } from '@react-three/fiber';
-import Model from './Model';
-
+import Model2 from './Model2';
 import { IoIosArrowForward } from "react-icons/io";
 import { CgMenuRightAlt } from "react-icons/cg";
 
@@ -39,7 +38,7 @@ const Mainelement = () => {
                         left: 0,
                         zIndex: 1,
                     }} >
-                    <Model />
+                    <Model2 />
                 </Canvas>
                 <section id='center' >
                     <nav>
